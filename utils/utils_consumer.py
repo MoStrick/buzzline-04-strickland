@@ -83,7 +83,8 @@ def create_kafka_consumer(
             enable_auto_commit=True,
             
                         # ↓↓↓ KEY SETTINGS FOR WINDOWS STABILITY ↓↓↓
-            consumer_timeout_ms=0,                   # ← CHANGED: never end iteration on timeout
+            # Block during iteration; don't auto-stop if no messages are present yet
+            consumer_timeout_ms=-1,
             request_timeout_ms=int(os.getenv("KAFKA_REQUEST_TIMEOUT_MS", "40000")),
             session_timeout_ms=int(os.getenv("KAFKA_SESSION_TIMEOUT_MS", "10000")),
             max_poll_interval_ms=int(os.getenv("KAFKA_MAX_POLL_INTERVAL_MS", "300000")),
