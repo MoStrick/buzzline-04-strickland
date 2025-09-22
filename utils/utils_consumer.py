@@ -10,6 +10,7 @@ Consumers subscribe to a topic and read messages from the Kafka topic.
 
 # Import packages from Python Standard Library
 from typing import Optional, Callable
+import os  # ← NEW: for env overrides
 
 # Import external packages
 from kafka import KafkaConsumer
@@ -34,7 +35,7 @@ def create_kafka_consumer(
     topic_provided: Optional[str] = None,
     group_id_provided: Optional[str] = None,
     value_deserializer_provided: Optional[Callable[[bytes], str]] = None,
-):
+)-> KafkaConsumer:
     """
     Create and return a Kafka consumer instance.
 
@@ -59,12 +60,14 @@ def create_kafka_consumer(
         logger.error(msg)
         raise ValueError(msg)
 
-    consumer_group_id = (group_id_provided or DEFAULT_CONSUMER_GROUP).strip()
+    # Allow an env override but keep your provided arg precedence
+    consumer_group_id = (group_id_provided or os.getenv("KAFKA_CONSUMER_GROUP_ID", DEFAULT_CONSUMER_GROUP)).strip()
 
+    # Robust string decoding (prevents crashes on odd bytes)
+    # Robust decode (avoid crashes on odd bytes)
     value_deserializer: Callable[[bytes], str] = value_deserializer_provided or (
-        lambda x: x.decode("utf-8")
+        lambda b: b.decode("utf-8", errors="replace")
     )
-
     logger.info(
         f"Creating Kafka consumer. Topic='{topic}' and group ID='{consumer_group_id}'."
     )
@@ -78,10 +81,15 @@ def create_kafka_consumer(
             bootstrap_servers=kafka_broker,
             auto_offset_reset="earliest",
             enable_auto_commit=True,
-            request_timeout_ms=30000,
-            session_timeout_ms=15000,
+            
+                        # ↓↓↓ KEY SETTINGS FOR WINDOWS STABILITY ↓↓↓
+            consumer_timeout_ms=0,                   # ← CHANGED: never end iteration on timeout
+            request_timeout_ms=int(os.getenv("KAFKA_REQUEST_TIMEOUT_MS", "40000")),
+            session_timeout_ms=int(os.getenv("KAFKA_SESSION_TIMEOUT_MS", "10000")),
+            max_poll_interval_ms=int(os.getenv("KAFKA_MAX_POLL_INTERVAL_MS", "300000")),
             heartbeat_interval_ms=3000,
-        )
+        )    
+        
         logger.info("Kafka consumer created successfully.")
         return consumer
     except Exception as e:

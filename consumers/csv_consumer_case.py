@@ -102,6 +102,7 @@ plt.ion()
 def detect_stall(rolling_window_deque: deque, window_size: int) -> bool:
     """
     Detect a temperature stall based on the rolling window.
+        A "stall" is when the range within the window <= threshold.
 
     Args:
         rolling_window_deque (deque): Rolling window of temperature readings.
@@ -134,7 +135,7 @@ def detect_stall(rolling_window_deque: deque, window_size: int) -> bool:
 #####################################
 
 
-def update_chart(rolling_window, window_size):
+def update_chart(rolling_window: deque, window_size: int) -> None:
     """
     Update temperature vs. time chart.
     Args:
@@ -149,7 +150,6 @@ def update_chart(rolling_window, window_size):
     # Use the label parameter to add a legend entry
     # Use the color parameter to set the line color
     ax.plot(timestamps, temperatures, label="Temperature", color="blue")
-
     # Use the built-in axes methods to set the labels and title
     ax.set_xlabel("Time")
     ax.set_ylabel("Temperature (°F)")
@@ -229,6 +229,10 @@ def process_message(message: str, rolling_window: deque, window_size: int) -> No
         logger.debug(f"Raw message: {message}")
 
         # Parse the JSON string into a Python dictionary
+        
+        if isinstance(message, (bytes, bytearray)):
+            message = message.decode("utf-8", errors="replace")
+            
         data: dict = json.loads(message)
         temperature = data.get("temperature")
         timestamp = data.get("timestamp")
@@ -240,11 +244,11 @@ def process_message(message: str, rolling_window: deque, window_size: int) -> No
             return
 
         # Append the temperature reading to the rolling window
-        rolling_window.append(temperature)
+        rolling_window.append(float(temperature))
 
         # Append the timestamp and temperature to the chart data
         timestamps.append(timestamp)
-        temperatures.append(temperature)
+        temperatures.append(float(temperature))
 
         # Update chart after processing this message
         update_chart(rolling_window=rolling_window, window_size=window_size)
@@ -292,21 +296,47 @@ def main() -> None:
     consumer = create_kafka_consumer(topic, group_id)
 
     # Poll and process messages
+    # Poll and process messages (Windows-friendly)
     logger.info(f"Polling messages from topic '{topic}'...")
     try:
-        for message in consumer:
-            message_str = message.value
-            logger.debug(f"Received message at offset {message.offset}: {message_str}")
-            process_message(message_str, rolling_window, window_size)
+        while True:
+            try:
+                msg_pack = consumer.poll(timeout_ms=1000)  # {TopicPartition: [ConsumerRecord, ...]}
+                if not msg_pack:
+                    continue
+
+                for tp, messages in msg_pack.items():
+                    for record in messages:
+                    # record.value may be bytes if no value_deserializer in utils
+                        message_str = record.value
+        
+                        logger.debug(
+                            f"Received message at offset {getattr(record, 'offset', '?')}: {message_str}"
+                        )
+                        process_message(message_str, rolling_window, window_size)
+
+            except ValueError as e:
+            # This is where Windows emits "Invalid file descriptor: -1"
+                logger.error(f"ValueError during poll (socket likely closed): {e}")
+                try:
+                    consumer.close()
+                except Exception:
+                    pass
+            # Recreate the consumer and continue
+                consumer = create_kafka_consumer(topic, group_id)
+                logger.info("Recreated consumer after ValueError.")
+                continue
+            
     except KeyboardInterrupt:
         logger.warning("Consumer interrupted by user.")
     except Exception as e:
         logger.error(f"Error while consuming messages: {e}")
     finally:
-        consumer.close()
+        try:
+            consumer.close()
+        except Exception:
+            pass
         logger.info(f"Kafka consumer for topic '{topic}' closed.")
-
-
 #####################################
 # Conditional Execution
 #####################################

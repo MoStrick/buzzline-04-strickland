@@ -1,0 +1,124 @@
+2025-09-21 19:39:19 | INFO | Sent message to topic 'smoker_csv': {'timestamp': '2025-09-22T00:39:19.110681', 'temperature': 133.2}
+2025-09-21 19:39:19 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:32:08.994580', 'temperature': 98.8}
+2025-09-21 19:39:19 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:32:13.995815', 'temperature': 99.2}
+2025-09-21 19:39:19 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:32:18.997116', 'temperature': 99.6}
+2025-09-21 19:39:19 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:32:23.998370', 'temperature': 100.0}
+2025-09-21 19:39:19 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:32:29.000106', 'temperature': 100.4}
+2025-09-21 19:39:19 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:32:34.001743', 'temperature': 100.8}
+2025-09-21 19:39:20 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:32:39.002737', 'temperature': 101.2}
+2025-09-21 19:39:20 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:32:44.004008', 'temperature': 101.6}
+2025-09-21 19:39:20 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:32:49.005481', 'temperature': 102.0}
+2025-09-21 19:39:20 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:32:54.006529', 'temperature': 102.4}
+2025-09-21 19:39:20 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:32:59.008210', 'temperature': 102.8}
+2025-09-21 19:39:20 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:33:04.009837', 'temperature': 103.2}
+2025-09-21 19:39:21 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:33:09.011119', 'temperature': 103.6}
+2025-09-21 19:39:21 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:33:14.012292', 'temperature': 104.0}
+2025-09-21 19:39:21 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:33:19.013762', 'temperature': 104.4}
+2025-09-21 19:39:21 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:33:24.014592', 'temperature': 104.8}
+2025-09-21 19:39:21 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:33:29.016010', 'temperature': 105.2}
+2025-09-21 19:39:21 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:33:34.017080', 'temperature': 105.6}
+2025-09-21 19:39:22 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:33:39.018456', 'temperature': 106.0}
+2025-09-21 19:39:22 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:33:44.019970', 'temperature': 106.4}
+2025-09-21 19:39:22 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:33:49.021146', 'temperature': 106.8}
+2025-09-21 19:39:22 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:33:54.022521', 'temperature': 107.2}
+2025-09-21 19:39:22 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:33:59.023992', 'temperature': 107.6}
+2025-09-21 19:39:23 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:34:04.025310', 'temperature': 108.0}
+2025-09-21 19:39:23 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:34:09.026904', 'temperature': 108.4}
+2025-09-21 19:39:23 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:34:14.028351', 'temperature': 108.8}
+2025-09-21 19:39:23 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:34:19.029975', 'temperature': 109.2}
+2025-09-21 19:39:23 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:34:24.031262', 'temperature': 109.6}
+2025-09-21 19:39:23 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:34:29.032632', 'temperature': 110.0}
+2025-09-21 19:39:24 | INFO | Sent message to topic 'smoker_csv': {'timestamp': '2025-09-22T00:39:24.111986', 'temperature': 133.6}
+2025-09-21 19:39:24 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:34:34.034079', 'temperature': 110.4}
+2025-09-21 19:39:24 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:34:39.035693', 'temperature': 110.8}
+2025-09-21 19:39:24 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:34:44.037003', 'temperature': 111.2}
+2025-09-21 19:39:24 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:34:49.038034', 'temperature': 111.6}
+2025-09-21 19:39:24 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:34:54.039729', 'temperature': 112.0}
+2025-09-21 19:39:25 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:34:59.041333', 'temperature': 112.4}
+2025-09-21 19:39:25 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:35:04.042800', 'temperature': 112.8}
+2025-09-21 19:39:25 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:35:09.043618', 'temperature': 113.2}
+2025-09-21 19:39:25 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:35:14.045179', 'temperature': 113.6}
+2025-09-21 19:39:25 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:35:19.046323', 'temperature': 114.0}
+2025-09-21 19:39:26 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:35:24.047902', 'temperature': 114.4}
+2025-09-21 19:39:26 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:35:29.049383', 'temperature': 114.8}
+2025-09-21 19:39:26 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:35:34.050685', 'temperature': 115.2}
+2025-09-21 19:39:26 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:35:39.052155', 'temperature': 115.6}
+2025-09-21 19:39:27 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:35:44.053373', 'temperature': 116.0}
+2025-09-21 19:39:27 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:35:49.054989', 'temperature': 116.4}
+2025-09-21 19:39:27 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:35:54.056743', 'temperature': 116.8}
+2025-09-21 19:39:27 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:35:59.057976', 'temperature': 117.2}
+2025-09-21 19:39:27 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:36:04.059059', 'temperature': 117.6}
+2025-09-21 19:39:28 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:36:09.060287', 'temperature': 118.0}
+2025-09-21 19:39:28 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:36:14.061880', 'temperature': 118.4}
+2025-09-21 19:39:28 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:36:19.062963', 'temperature': 118.8}
+2025-09-21 19:39:28 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:36:24.064092', 'temperature': 119.2}
+2025-09-21 19:39:29 | INFO | Sent message to topic 'smoker_csv': {'timestamp': '2025-09-22T00:39:29.112879', 'temperature': 134.0}
+2025-09-21 19:39:29 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:36:29.064937', 'temperature': 119.6}
+2025-09-21 19:39:29 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:36:34.066486', 'temperature': 120.0}
+2025-09-21 19:39:29 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:36:39.067692', 'temperature': 120.4}
+2025-09-21 19:39:29 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:36:44.069145', 'temperature': 120.8}
+2025-09-21 19:39:30 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:36:49.070633', 'temperature': 121.2}
+2025-09-21 19:39:30 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:36:54.071881', 'temperature': 121.6}
+2025-09-21 19:39:30 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:36:59.073468', 'temperature': 122.0}
+2025-09-21 19:39:30 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:37:04.074655', 'temperature': 122.4}
+2025-09-21 19:39:31 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:37:09.075862', 'temperature': 122.8}
+2025-09-21 19:39:31 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:37:14.077663', 'temperature': 123.2}
+2025-09-21 19:39:31 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:37:19.079076', 'temperature': 123.6}
+2025-09-21 19:39:31 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:37:24.080201', 'temperature': 124.0}
+2025-09-21 19:39:31 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:37:29.081510', 'temperature': 124.4}
+2025-09-21 19:39:32 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:37:34.083056', 'temperature': 124.8}
+2025-09-21 19:39:32 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:37:39.084107', 'temperature': 125.2}
+2025-09-21 19:39:32 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:37:44.085654', 'temperature': 125.6}
+2025-09-21 19:39:33 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:37:49.087127', 'temperature': 126.0}
+2025-09-21 19:39:33 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:37:54.088225', 'temperature': 126.4}
+2025-09-21 19:39:33 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:37:59.089841', 'temperature': 126.8}
+2025-09-21 19:39:33 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:38:04.092033', 'temperature': 127.2}
+2025-09-21 19:39:34 | INFO | Sent message to topic 'smoker_csv': {'timestamp': '2025-09-22T00:39:34.114592', 'temperature': 134.4}
+2025-09-21 19:39:34 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:38:09.093367', 'temperature': 127.6}
+2025-09-21 19:39:34 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:38:14.095034', 'temperature': 128.0}
+2025-09-21 19:39:34 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:38:19.095907', 'temperature': 128.4}
+2025-09-21 19:39:35 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:38:24.097273', 'temperature': 128.8}
+2025-09-21 19:39:35 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:38:29.098357', 'temperature': 129.2}
+2025-09-21 19:39:35 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:38:34.099342', 'temperature': 129.6}
+2025-09-21 19:39:36 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:38:39.100553', 'temperature': 130.0}
+2025-09-21 19:39:36 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:38:44.101899', 'temperature': 130.4}
+2025-09-21 19:39:36 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:38:49.102985', 'temperature': 130.8}
+2025-09-21 19:39:37 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:38:54.103936', 'temperature': 131.2}
+2025-09-21 19:39:37 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:38:59.105671', 'temperature': 131.6}
+2025-09-21 19:39:37 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:39:04.106871', 'temperature': 132.0}
+2025-09-21 19:39:37 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:39:09.108109', 'temperature': 132.4}
+2025-09-21 19:39:38 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:39:14.109037', 'temperature': 132.8}
+2025-09-21 19:39:38 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:39:19.110681', 'temperature': 133.2}
+2025-09-21 19:39:38 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:39:24.111986', 'temperature': 133.6}
+2025-09-21 19:39:39 | INFO | Sent message to topic 'smoker_csv': {'timestamp': '2025-09-22T00:39:39.116036', 'temperature': 134.8}
+2025-09-21 19:39:39 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:39:29.112879', 'temperature': 134.0}
+2025-09-21 19:39:39 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:39:34.114592', 'temperature': 134.4}
+2025-09-21 19:39:39 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:39:39.116036', 'temperature': 134.8}
+2025-09-21 19:39:44 | INFO | Sent message to topic 'smoker_csv': {'timestamp': '2025-09-22T00:39:44.117377', 'temperature': 135.2}
+2025-09-21 19:39:44 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:39:44.117377', 'temperature': 135.2}
+2025-09-21 19:39:49 | INFO | Sent message to topic 'smoker_csv': {'timestamp': '2025-09-22T00:39:49.118688', 'temperature': 135.6}
+2025-09-21 19:39:49 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:39:49.118688', 'temperature': 135.6}
+2025-09-21 19:39:54 | INFO | Sent message to topic 'smoker_csv': {'timestamp': '2025-09-22T00:39:54.120041', 'temperature': 136.0}
+2025-09-21 19:39:54 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:39:54.120041', 'temperature': 136.0}
+2025-09-21 19:39:59 | INFO | Sent message to topic 'smoker_csv': {'timestamp': '2025-09-22T00:39:59.121564', 'temperature': 136.4}
+2025-09-21 19:39:59 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:39:59.121564', 'temperature': 136.4}
+2025-09-21 19:40:04 | INFO | Sent message to topic 'smoker_csv': {'timestamp': '2025-09-22T00:40:04.122967', 'temperature': 136.8}
+2025-09-21 19:40:04 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:40:04.122967', 'temperature': 136.8}
+2025-09-21 19:40:09 | INFO | Sent message to topic 'smoker_csv': {'timestamp': '2025-09-22T00:40:09.124424', 'temperature': 137.2}
+2025-09-21 19:40:09 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:40:09.124424', 'temperature': 137.2}
+2025-09-21 19:40:14 | INFO | Sent message to topic 'smoker_csv': {'timestamp': '2025-09-22T00:40:14.125692', 'temperature': 137.6}
+2025-09-21 19:40:14 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:40:14.125692', 'temperature': 137.6}
+2025-09-21 19:40:19 | INFO | Sent message to topic 'smoker_csv': {'timestamp': '2025-09-22T00:40:19.127594', 'temperature': 138.0}
+2025-09-21 19:40:19 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:40:19.127594', 'temperature': 138.0}
+2025-09-21 19:40:24 | INFO | Sent message to topic 'smoker_csv': {'timestamp': '2025-09-22T00:40:24.129222', 'temperature': 138.4}
+2025-09-21 19:40:24 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:40:24.129222', 'temperature': 138.4}
+2025-09-21 19:40:29 | INFO | Sent message to topic 'smoker_csv': {'timestamp': '2025-09-22T00:40:29.130417', 'temperature': 138.8}
+2025-09-21 19:40:29 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:40:29.130417', 'temperature': 138.8}
+2025-09-21 19:40:34 | INFO | Sent message to topic 'smoker_csv': {'timestamp': '2025-09-22T00:40:34.132354', 'temperature': 139.2}
+2025-09-21 19:40:34 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:40:34.132354', 'temperature': 139.2}
+2025-09-21 19:40:39 | INFO | Sent message to topic 'smoker_csv': {'timestamp': '2025-09-22T00:40:39.133941', 'temperature': 139.6}
+2025-09-21 19:40:39 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:40:39.133941', 'temperature': 139.6}
+2025-09-21 19:40:44 | INFO | Sent message to topic 'smoker_csv': {'timestamp': '2025-09-22T00:40:44.135234', 'temperature': 140.0}
+2025-09-21 19:40:44 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:40:44.135234', 'temperature': 140.0}
+2025-09-21 19:40:49 | INFO | Sent message to topic 'smoker_csv': {'timestamp': '2025-09-22T00:40:49.136417', 'temperature': 140.4}
+2025-09-21 19:40:49 | INFO | Processed JSON message: {'timestamp': '2025-09-22T00:40:49.136417', 'temperature': 140.4}
